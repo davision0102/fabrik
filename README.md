@@ -12,7 +12,7 @@ Un template React gratuit pour créer un vrai site, même si tu n'es pas dévelo
 [![Deploy](https://github.com/davision0102/fabrik/actions/workflows/deploy.yml/badge.svg)](https://davision0102.github.io/fabrik/)
 ![Licence MIT](https://img.shields.io/badge/licence-MIT-2b795c)
 
-[Voir la démo](https://davision0102.github.io/fabrik/) · [Utiliser ce template](https://github.com/davision0102/fabrik/generate) · [Guide pas à pas](#premiers-pas-pas-à-pas)
+[Le site de Fabrik](https://davision0102.github.io/fabrik-site/) · [Utiliser ce template](https://github.com/davision0102/fabrik/generate) · [Guide pas à pas](#premiers-pas-pas-à-pas)
 
 <img src="docs/screenshot.png" alt="La page de départ de Fabrik : Let's design." width="860" />
 
