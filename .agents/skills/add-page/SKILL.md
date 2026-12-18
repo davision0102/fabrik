@@ -1,6 +1,6 @@
 ---
 name: add-page
-description: Créer une nouvelle page (route) dans l'app et l'ajouter à la navigation. À utiliser quand on demande une page, un écran, une route ou une section accessible par URL.
+description: Créer une nouvelle page (route) dans l'app, et l'ajouter au menu s'il existe. À utiliser quand on demande une page, un écran, une route ou une section accessible par URL.
 ---
 
 # Ajouter une page
@@ -48,9 +48,10 @@ Le routing est fait par TanStack Router à partir des fichiers de `src/routes/`.
    <h1>{t.pricing.title}</h1>
    ```
 
-   Le libellé du lien de navigation va dans `nav` des deux fichiers.
-
-4. **Ajouter le lien** dans la navigation de `src/routes/__root.tsx`, à côté des autres `<Link>`, avec la même classe `navLinkClass`.
+4. **Relier la page** : le starter n'a pas de menu au départ (`src/routes/__root.tsx` est vide à dessein).
+   - Si un en-tête avec menu existe déjà, ajoute le lien à côté des autres `<Link>`.
+   - Sinon, demande à l'utilisateur s'il veut un menu. S'il dit oui, crée l'en-tête dans `__root.tsx` (logo ou nom du site via `site.name`, liens `<Link>`, et déplace-y les boutons thème et langue qui flottent en haut à droite). Les libellés vont dans une section `nav` de `fr.ts` et `en.ts`.
+   - Si la page remplace la page de départ « Let's design », modifie directement `src/routes/index.tsx`.
 
 5. **Vérifier** : `npm run build` (les liens vers une route inexistante cassent le build, c'est voulu), puis ouvrir la page en clair et en sombre, en français et en anglais.
 

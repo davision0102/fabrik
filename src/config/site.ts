@@ -8,10 +8,4 @@ export const site = {
   repo: 'davision0102/fabrik',
   /** Adresse de la démo en ligne (GitHub Pages, voir le skill `deploy`). */
   demoUrl: 'https://davision0102.github.io/fabrik/',
-  get githubUrl() {
-    return `https://github.com/${this.repo}`
-  },
-  get templateUrl() {
-    return `https://github.com/${this.repo}/generate`
-  },
 } as const

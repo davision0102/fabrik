@@ -5,9 +5,9 @@ import { useI18n } from '@/i18n/context'
 import { I18nProvider } from '@/i18n/provider'
 import { LanguageSwitch } from './language-switch'
 
-function HomeLabel() {
+function ThemeLabel() {
   const { t } = useI18n()
-  return <p>{t.nav.home}</p>
+  return <p>{t.theme.toDark}</p>
 }
 
 describe('LanguageSwitch', () => {
@@ -20,19 +20,19 @@ describe('LanguageSwitch', () => {
     render(
       <I18nProvider>
         <LanguageSwitch />
-        <HomeLabel />
+        <ThemeLabel />
       </I18nProvider>,
     )
 
-    expect(screen.getByText('Accueil')).toBeInTheDocument()
+    expect(screen.getByText('Passer en thème sombre')).toBeInTheDocument()
 
     await user.click(screen.getByRole('button', { name: 'English' }))
-    expect(screen.getByText('Home')).toBeInTheDocument()
+    expect(screen.getByText('Switch to dark theme')).toBeInTheDocument()
     expect(document.documentElement.lang).toBe('en')
     expect(localStorage.getItem('lang')).toBe('en')
 
     await user.click(screen.getByRole('button', { name: 'Français' }))
-    expect(screen.getByText('Accueil')).toBeInTheDocument()
+    expect(screen.getByText('Passer en thème sombre')).toBeInTheDocument()
     expect(document.documentElement.lang).toBe('fr')
   })
 })

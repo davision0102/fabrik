@@ -1,14 +1,14 @@
 import { LANGS, useI18n } from '@/i18n/context'
 import { cn } from '@/lib/utils'
 
-/** Sélecteur FR / EN affiché dans l'en-tête. */
+/** Sélecteur FR / EN. */
 export function LanguageSwitch() {
   const { lang, setLang, t } = useI18n()
 
   return (
     <div
       role="group"
-      aria-label={t.nav.language}
+      aria-label={t.languages.label}
       className="flex items-center rounded-full border border-border p-0.5"
     >
       {LANGS.map((code) => (
