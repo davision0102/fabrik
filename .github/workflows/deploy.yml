@@ -32,6 +32,15 @@ jobs:
       # Les pages sont gérées par le routeur côté navigateur : on sert index.html
       # pour toute adresse inconnue afin que /ui ou un lien partagé fonctionne.
       - run: cp dist/index.html dist/404.html
+      # Optionnel : si la variable REDIRECT_URL est définie (Settings → Secrets and
+      # variables → Actions → Variables), le site publié renvoie vers cette adresse.
+      - if: ${{ vars.REDIRECT_URL != '' }}
+        env:
+          REDIRECT_URL: ${{ vars.REDIRECT_URL }}
+        run: |
+          printf '<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=%s"><link rel="canonical" href="%s"><title>Redirection</title><a href="%s">%s</a>\n' \
+            "$REDIRECT_URL" "$REDIRECT_URL" "$REDIRECT_URL" "$REDIRECT_URL" > dist/index.html
+          cp dist/index.html dist/404.html
       - uses: actions/upload-pages-artifact@v5
         with:
           path: dist
