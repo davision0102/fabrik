@@ -223,7 +223,7 @@ An idea, a bug, a missing skill, a step in the guide that isn't clear? Open an i
 
 The `main` branch is protected: changes go through a pull request, and automated checks must pass before merging.
 
-The project's main milestones, and the reasoning behind each choice, are in the [changelog](CHANGELOG.md) (in French).
+The project's main milestones, and the reasoning behind each choice, are in the [changelog](https://github.com/davision0102/fabrik-site/blob/main/CHANGELOG.md) (in French), in the Fabrik website repository.
 
 ## License
 

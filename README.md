@@ -221,7 +221,7 @@ Une idée, un bug, une fiche qui manque, une étape du guide pas claire ? Ouvre 
 
 La branche `main` est protégée : les modifications passent par une pull request, et les vérifications automatiques doivent être au vert avant la fusion.
 
-Les grandes étapes du projet, et le pourquoi de chaque choix, sont dans le [journal des changements](CHANGELOG.md).
+Les grandes étapes du projet, et le pourquoi de chaque choix, sont dans le [journal des changements](https://github.com/davision0102/fabrik-site/blob/main/CHANGELOG.md), sur le dépôt du site de Fabrik.
 
 ## Licence
 

@@ -8,7 +8,7 @@ export const LANGS: Lang[] = ['fr', 'en']
 type I18n = {
   lang: Lang
   setLang: (lang: Lang) => void
-  /** Les textes de la langue active : `t.home.titleStart`, `t.nav.home`… */
+  /** Les textes de la langue active : `t.start.title`, `t.theme.toDark`… */
   t: Dictionary
 }
 
