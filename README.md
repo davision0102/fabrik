@@ -14,7 +14,7 @@ Un template React gratuit pour créer un vrai site, même si tu n'es pas dévelo
 
 [Voir la démo](https://davision0102.github.io/fabrik/) · [Utiliser ce template](https://github.com/davision0102/fabrik/generate) · [Guide pas à pas](#premiers-pas-pas-à-pas)
 
-<img src="docs/screenshot.png" alt="Page d'accueil de Fabrik" width="860" />
+<img src="docs/screenshot.png" alt="La page de départ de Fabrik : Let's design." width="860" />
 
 </div>
 
@@ -34,10 +34,11 @@ Fabrik, c'est cette base. Je l'utilise pour mes propres projets et je la partage
 
 ## Ce qui est déjà prêt
 
+- **Une page blanche pour commencer** : ton site s'ouvre sur « Let's design », sans menu ni contenu à effacer. Ton premier écran prend sa place.
 - **Une bibliothèque de composants** : boutons, champs, fenêtres, cartes… Tu les vois tous sur la page `/ui` du site, comme une librairie Figma.
 - **Un design system en variables** : couleurs, polices et arrondis sont réglés dans un seul fichier. Tu changes la couleur principale, tout le site suit.
 - **Le mode clair et le mode sombre**, sans rien faire.
-- **Français et anglais** : un bouton FR / EN dans le menu, et tous les textes rangés dans deux fichiers faciles à modifier.
+- **Français et anglais** : un bouton FR / EN en haut à droite, et tous les textes rangés dans deux fichiers faciles à modifier.
 - **Un mode d'emploi pour ton assistant IA** : il sait comment ajouter une page ou un composant sans casser le reste.
 - **De ta maquette au site** : partage un lien Figma ou une capture, l'assistant l'intègre avec les composants du projet.
 - **Des garde-fous** : si quelque chose ne va pas dans le code, tu es prévenu avant que ce soit en ligne.
@@ -75,17 +76,18 @@ npm install
 npm run dev
 ```
 
-La première télécharge ce dont le projet a besoin (une seule fois). La deuxième lance le site. Ouvre [localhost:5173](http://localhost:5173) dans ton navigateur : c'est ton site, sur ton ordinateur. Il se met à jour tout seul à chaque modification.
+La première télécharge ce dont le projet a besoin (une seule fois). La deuxième lance le site. Ouvre [localhost:5173](http://localhost:5173) dans ton navigateur : tu vois une page « Let's design ». C'est ton site, sur ton ordinateur, prêt à recevoir ton premier écran. Il se met à jour tout seul à chaque modification.
 
 ### 4. Demande ce que tu veux à ton assistant
 
 Ouvre le chat de l'assistant dans l'éditeur et écris comme tu parlerais à un développeur. Par exemple :
 
 - « Renomme le projet en Studio Lumen et change la couleur principale en vert sapin »
-- « Remplace la page d'accueil par mon portfolio : une intro, puis mes projets en grille »
+- « Remplace la page Let's design par mon portfolio : une intro, puis mes projets en grille »
 - « Ajoute une page contact avec un formulaire nom, e-mail et message »
 - « Utilise la police Fraunces pour les titres »
 - « Intègre cette maquette : » suivi d'un lien Figma ou d'une capture d'écran
+- « Ajoute un menu en haut avec Accueil, Projets et Contact »
 - « Fais une passe de finition sur la page d'accueil »
 
 Il lit le mode d'emploi du projet et suit ses règles. Regarde le résultat dans ton navigateur et ajuste au fur et à mesure.

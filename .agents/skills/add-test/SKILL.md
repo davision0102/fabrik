@@ -33,7 +33,7 @@ describe('Counter', () => {
 })
 ```
 
-Exemples réels dans le projet : `src/components/theme-toggle.test.tsx`, `src/components/copy-command.test.tsx`.
+Exemples réels dans le projet : `src/components/theme-toggle.test.tsx`, `src/components/language-switch.test.tsx`.
 
 ## Lancer
 

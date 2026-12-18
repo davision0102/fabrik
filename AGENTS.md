@@ -8,7 +8,8 @@ Format ouvert : https://agents.md
 Le public visé comprend des designers et des personnes qui ne codent pas : explique simplement ce que tu fais, sans jargon, et propose de vérifier le rendu dans le navigateur.
 
 Fabrik est un starter React : une base propre pour lancer un site, une app ou un prototype.
-Le nom et les liens du projet sont centralisés dans `src/config/site.ts`. Le site est bilingue (français et anglais, sélecteur FR / EN dans l'en-tête) : tous les textes visibles sont dans `src/i18n/fr.ts` et `src/i18n/en.ts`.
+Il démarre volontairement vide : une page « Let's design » (`src/routes/index.tsx`), sans en-tête, menu ni pied de page. Le premier écran demandé remplace cette page ; l'en-tête et le menu s'ajoutent dans `src/routes/__root.tsx` quand le projet en a besoin.
+Le nom et les liens du projet sont centralisés dans `src/config/site.ts`. Le site est bilingue (français et anglais, sélecteur FR / EN en haut à droite) : tous les textes visibles sont dans `src/i18n/fr.ts` et `src/i18n/en.ts`.
 
 ## Stack
 
@@ -61,7 +62,7 @@ src/
 
 Recettes dans `.agents/skills/` — lis la bonne avant de commencer :
 
-- `add-page` — créer une nouvelle page et l'ajouter à la navigation
+- `add-page` — créer une nouvelle page (et un menu si le projet en a besoin)
 - `add-component` — installer un composant shadcn/ui
 - `design-system` — couleurs, polices et règles visuelles du thème
 - `rebrand` — renommer le projet et changer son identité

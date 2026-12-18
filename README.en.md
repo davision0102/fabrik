@@ -14,7 +14,7 @@ A free React template to build a real website, even if you're not a developer.
 
 [See the demo](https://davision0102.github.io/fabrik/) · [Use this template](https://github.com/davision0102/fabrik/generate) · [Step-by-step guide](#getting-started-step-by-step)
 
-<img src="docs/screenshot.png" alt="Fabrik home page" width="860" />
+<img src="docs/screenshot.png" alt="Fabrik's starting page: Let's design." width="860" />
 
 </div>
 
@@ -26,7 +26,7 @@ AI assistants have made all of this much more approachable. But one thing was mi
 
 Fabrik is that starting point. I use it for my own projects, and I'm sharing it for anyone in the same situation I was in.
 
-> The site comes in French and English, with an FR / EN switch in the menu. The AI skills are written in French, which assistants handle just fine.
+> The site comes in French and English, with an FR / EN switch in the top right corner. The AI skills are written in French, which assistants handle just fine.
 
 ## Who it's for
 
@@ -39,7 +39,8 @@ Fabrik is that starting point. I use it for my own projects, and I'm sharing it 
 - **A component library**: buttons, inputs, dialogs, cards… You can see them all on the `/ui` page of the site, like a Figma library.
 - **A design system in variables**: colors, fonts and corner radius live in a single file. Change the main color, and the whole site follows.
 - **Light and dark mode**, out of the box.
-- **French and English**: an FR / EN switch in the menu, with all the text in two easy-to-edit files.
+- **A blank page to start from**: your site opens on "Let's design", with no menu and nothing to delete. Your first screen takes its place.
+- **French and English**: an FR / EN switch in the top right corner, with all the text in two easy-to-edit files.
 - **Instructions for your AI assistant**: it knows how to add a page or a component without breaking the rest.
 - **From mockup to website**: share a Figma link or a screenshot, and the assistant builds it with the project's components.
 - **Safety nets**: if something's wrong in the code, you find out before it goes live.
@@ -77,17 +78,18 @@ npm install
 npm run dev
 ```
 
-The first one downloads what the project needs (only once). The second one starts the site. Open [localhost:5173](http://localhost:5173) in your browser: that's your site, running on your computer. It updates by itself every time you make a change.
+The first one downloads what the project needs (only once). The second one starts the site. Open [localhost:5173](http://localhost:5173) in your browser: you'll see a "Let's design" page. That's your site, running on your computer, ready for your first screen. It updates by itself every time you make a change.
 
 ### 4. Ask your assistant for what you want
 
 Open the assistant's chat in your editor and write the way you'd talk to a developer. For example:
 
 - "Rename the project to Studio Lumen and change the main color to forest green"
-- "Replace the home page with my portfolio: a short intro, then my projects in a grid"
+- "Replace the Let's design page with my portfolio: a short intro, then my projects in a grid"
 - "Add a contact page with a name, email and message form"
 - "Use the Fraunces font for headings"
 - "Build this design:" followed by a Figma link or a screenshot
+- "Add a top menu with Home, Projects and Contact"
 - "Do a polish pass on the home page"
 
 It reads the project's instructions and follows its rules. Check the result in your browser and adjust as you go.
