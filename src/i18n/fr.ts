@@ -20,6 +20,35 @@ export const fr = {
   footer: {
     license: 'open source sous licence MIT',
     code: 'Voir le code sur GitHub →',
+    updated: 'Mis à jour le',
+  },
+  changelog: {
+    eyebrow: 'Journal',
+    title: 'Les dernières nouveautés',
+    intro:
+      'Ce qui a changé dans Fabrik, du plus récent au plus ancien. Chaque modification visible du site ou du template y a sa ligne.',
+    entries: [
+      {
+        date: '2026-12-18',
+        title: 'Un journal des changements',
+        text: 'Cette page\u00a0: les nouveautés de Fabrik en bref, avec un lien discret en bas de chaque page.',
+      },
+      {
+        date: '2026-11-23',
+        title: 'Nouvelle couleur\u00a0: vert sauge',
+        text: 'Le thème passe à un vert sauge plus doux, en clair comme en sombre.',
+      },
+      {
+        date: '2026-11-18',
+        title: 'Le site parle anglais',
+        text: 'Un sélecteur FR / EN dans l’en-tête, des textes rangés dans deux fichiers, et un README en anglais.',
+      },
+      {
+        date: '2026-11-13',
+        title: 'Pensé pour les designers',
+        text: 'Nouveaux textes, guide pas à pas, skills design, page 404, démo en ligne et image de partage.',
+      },
+    ],
   },
   home: {
     tagline: 'Template React gratuit, pensé pour les designers',

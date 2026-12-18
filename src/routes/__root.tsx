@@ -7,6 +7,7 @@ import { ThemeToggle } from '@/components/theme-toggle'
 import { buttonVariants } from '@/components/ui/button'
 import { site } from '@/config/site'
 import { useI18n } from '@/i18n/context'
+import { formatDate } from '@/lib/format-date'
 import { cn } from '@/lib/utils'
 
 export const Route = createRootRoute({
@@ -18,7 +19,7 @@ const navLinkClass =
   'rounded-full px-3 py-1.5 text-sm text-muted-foreground transition-colors hover:text-foreground [&.active]:bg-secondary [&.active]:text-foreground'
 
 function RootLayout() {
-  const { t } = useI18n()
+  const { t, lang } = useI18n()
 
   return (
     <div className="flex min-h-svh flex-col">
@@ -70,14 +71,23 @@ function RootLayout() {
           <p>
             {site.name} · {t.footer.license}
           </p>
-          <a
-            href={site.githubUrl}
-            target="_blank"
-            rel="noreferrer"
-            className="hover:text-foreground"
-          >
-            {t.footer.code}
-          </a>
+          <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+            <Link
+              to="/changelog"
+              className="transition-colors hover:text-foreground [&.active]:text-foreground"
+            >
+              {t.footer.updated}{' '}
+              {formatDate(t.changelog.entries[0].date, lang, 'short')}
+            </Link>
+            <a
+              href={site.githubUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="transition-colors hover:text-foreground"
+            >
+              {t.footer.code}
+            </a>
+          </div>
         </div>
       </footer>
     </div>

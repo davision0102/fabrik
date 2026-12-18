@@ -55,6 +55,7 @@ src/
 - **Composants UI** : ajouter avec `npx shadcn@latest add <nom>`, puis l'exposer sur la page `/ui`.
 - **Liens** : `<Link>` de TanStack Router pour la navigation interne, `<a>` pour l'externe.
 - **Textes** : jamais écrits en dur dans les composants. Ajoute chaque texte dans `src/i18n/fr.ts` **et** `src/i18n/en.ts` (TypeScript signale une traduction manquante), puis lis-le avec `const { t } = useI18n()`. Le nom du projet vient de `site.name`.
+- **Journal** : après un changement visible du site ou du template, ajoute une entrée en tête de `changelog.entries` dans `fr.ts` **et** `en.ts` (date `AAAA-MM-JJ`, titre court, une phrase). La page `/changelog` et la date du pied de page se mettent à jour seules ; un test vérifie que les deux langues ont les mêmes dates.
 - **Simplicité** : pas de nouvelle dépendance sans raison claire, pas de fichiers inutiles.
 
 ## Skills disponibles

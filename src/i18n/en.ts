@@ -18,6 +18,35 @@ export const en: Dictionary = {
   footer: {
     license: 'open source under the MIT license',
     code: 'View the code on GitHub →',
+    updated: 'Updated',
+  },
+  changelog: {
+    eyebrow: 'Changelog',
+    title: 'What’s new',
+    intro:
+      'What changed in Fabrik, newest first. Every visible change to the site or the template gets a line here.',
+    entries: [
+      {
+        date: '2026-12-18',
+        title: 'A changelog',
+        text: 'This page: Fabrik’s latest changes at a glance, with a discreet link at the bottom of every page.',
+      },
+      {
+        date: '2026-11-23',
+        title: 'New color: sage green',
+        text: 'The theme moves to a softer sage green, in both light and dark mode.',
+      },
+      {
+        date: '2026-11-18',
+        title: 'The site speaks English',
+        text: 'An FR / EN switch in the header, text stored in two files, and an English README.',
+      },
+      {
+        date: '2026-11-13',
+        title: 'Made for designers',
+        text: 'New copy, a step-by-step guide, design skills, a 404 page, a live demo and a share image.',
+      },
+    ],
   },
   home: {
     tagline: 'Free React template, made for designers',
