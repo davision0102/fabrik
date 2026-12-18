@@ -147,17 +147,28 @@ Pour les tâches courantes, le projet contient aussi 11 fiches pas à pas, appel
 | `deploy`   | mettre le site en ligne                    |
 | `rebrand`  | renommer le projet et changer son identité |
 
-### Aller plus loin : des skills design à installer
+**Skills design de la communauté (déjà inclus)**
 
-D'autres designers partagent leurs propres skills, et ils se marient très bien avec Fabrik. Ils ne sont pas inclus pour que tu aies toujours leur dernière version : installe ceux qui t'intéressent, d'une commande dans le terminal du projet.
+Ces skills viennent d'autres designers. Ils sont en anglais et gardent leur licence d'origine (fichier `LICENSE` dans leur dossier). Les règles de Fabrik passent avant les leurs : couleurs du thème, textes dans `src/i18n/`.
 
-- **[Impeccable](https://github.com/pbakaus/impeccable)**, de Paul Bakaus : un vocabulaire de design pour ton assistant. Tu peux lui demander de critiquer une page, de la peaufiner, de rendre le design plus audacieux, et il repère les tics visuels typiques des sites faits par IA.
-  ```bash
-  npx impeccable install
-  ```
-- **[Les skills d'Emil Kowalski](https://github.com/emilkowalski/skills)**, le créateur de Sonner et Vaul : animations, détails d'interface, tests de résistance avec des contenus extrêmes. Le plus connu est `emil-design-eng`, qui apprend à l'assistant à soigner les détails qui font qu'une interface paraît haut de gamme.
+| Skill                   | Auteur                                                         | Ce qu'il fait faire à l'assistant                                                            |
+| ----------------------- | -------------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| `impeccable`            | [Paul Bakaus](https://github.com/pbakaus/impeccable)           | critiquer, peaufiner, rendre plus audacieux ou plus sobre une page, repérer les tics « IA »  |
+| `web-design-guidelines` | [Vercel](https://github.com/vercel-labs/agent-skills)          | vérifier l'interface contre les règles d'interface web de Vercel (accessibilité, UX)         |
+| `unslop`                | [Damir Sokolovsky](https://heydamir.design/unslop) (CC BY 4.0) | donner du caractère à une interface qui a « l'air faite par IA »                             |
+| `emil-design-eng`       | [Emil Kowalski](https://github.com/emilkowalski/skills)        | soigner les détails qui font qu'une interface paraît haut de gamme                           |
+| `apple-design`          | [Emil Kowalski](https://github.com/emilkowalski/skills)        | s'inspirer de l'approche d'Apple : mouvements fluides, matières, typographie, profondeur     |
+| `break-ui`              | [Emil Kowalski](https://github.com/emilkowalski/skills)        | tester l'interface avec des contenus extrêmes (noms très longs, champs vides…) et la réparer |
+
+### Aller plus loin
+
+- **Les autres skills d'Emil Kowalski** (animations, gestes, mobile…) s'installent d'une commande dans le terminal du projet :
   ```bash
   npx skills@latest add emilkowalski/skills
+  ```
+- **Mettre à jour Impeccable** vers sa dernière version :
+  ```bash
+  npx impeccable install
   ```
 - **Le serveur MCP de Figma** : si tu utilises Figma, il permet à l'assistant de lire directement tes maquettes à partir d'un lien. Le skill `from-figma` s'en sert automatiquement. L'installation dépend de ton éditeur : cherche « Figma MCP » dans sa documentation.
 

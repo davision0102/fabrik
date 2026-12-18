@@ -73,6 +73,17 @@ Recettes dans `.agents/skills/` — lis la bonne avant de commencer :
 - `polish-ui` — passe de finition : états, responsive, mode sombre, accessibilité
 - `add-motion` — animations utiles, bonnes durées, respect de reduced-motion
 
+Skills design de la communauté (en anglais, licence d'origine dans leur dossier) :
+
+- `impeccable` — concevoir, critiquer, peaufiner une interface (Paul Bakaus)
+- `web-design-guidelines` — audit contre les Web Interface Guidelines de Vercel
+- `unslop` — retirer le « look IA » d'une interface (Damir Sokolovsky, CC BY 4.0)
+- `emil-design-eng` — finition et détails d'interface (Emil Kowalski)
+- `apple-design` — approche d'Apple adaptée au web : mouvement, matières, typo (Emil Kowalski)
+- `break-ui` — tester l'interface avec des contenus extrêmes (Emil Kowalski)
+
+Ces skills sont génériques : les conventions de ce fichier passent avant les leurs (tokens du thème, textes dans `src/i18n/`, composants shadcn). Ne modifie pas leurs fichiers, sauf pour les mettre à jour depuis leur source.
+
 ## Outils MCP
 
 `.mcp.json` déclare le serveur MCP shadcn : il permet de chercher et d'installer des composants depuis le registre shadcn.
