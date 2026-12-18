@@ -2,3 +2,11 @@ dist
 node_modules
 package-lock.json
 src/routeTree.gen.ts
+
+# Skills tiers : gardés tels quels
+.agents/skills/impeccable
+.agents/skills/web-design-guidelines
+.agents/skills/unslop
+.agents/skills/emil-design-eng
+.agents/skills/apple-design
+.agents/skills/break-ui

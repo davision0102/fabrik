@@ -149,17 +149,28 @@ For common tasks, the project also includes 11 step-by-step guides, called "skil
 | `deploy`   | put the site online                        |
 | `rebrand`  | rename the project and change its identity |
 
-### Going further: design skills to install
+**Community design skills (already included)**
 
-Other designers share their own skills, and they work really well with Fabrik. They're not bundled, so you always get their latest version: install the ones you like with a single command in the project's terminal.
+These skills come from other designers. They keep their original license (a `LICENSE` file in their folder). Fabrik's rules come first: theme colors, text in `src/i18n/`.
 
-- **[Impeccable](https://github.com/pbakaus/impeccable)**, by Paul Bakaus: a design vocabulary for your assistant. Ask it to critique a page, polish it, or make the design bolder, and it spots the visual tics typical of AI-made sites.
-  ```bash
-  npx impeccable install
-  ```
-- **[Emil Kowalski's skills](https://github.com/emilkowalski/skills)**, by the creator of Sonner and Vaul: animations, interface details, stress tests with extreme content. The best known is `emil-design-eng`, which teaches the assistant the details that make an interface feel high-end.
+| Skill                   | Author                                                         | What it has the assistant do                                                      |
+| ----------------------- | -------------------------------------------------------------- | --------------------------------------------------------------------------------- |
+| `impeccable`            | [Paul Bakaus](https://github.com/pbakaus/impeccable)           | critique, polish, make a page bolder or quieter, spot the tics of AI-made sites   |
+| `web-design-guidelines` | [Vercel](https://github.com/vercel-labs/agent-skills)          | check the interface against Vercel's Web Interface Guidelines (accessibility, UX) |
+| `unslop`                | [Damir Sokolovsky](https://heydamir.design/unslop) (CC BY 4.0) | give character to an interface that "looks AI-made"                               |
+| `emil-design-eng`       | [Emil Kowalski](https://github.com/emilkowalski/skills)        | care for the details that make an interface feel high-end                         |
+| `apple-design`          | [Emil Kowalski](https://github.com/emilkowalski/skills)        | borrow Apple's approach: fluid motion, materials, typography, depth               |
+| `break-ui`              | [Emil Kowalski](https://github.com/emilkowalski/skills)        | stress-test the interface with extreme content (very long names, empty fields…)   |
+
+### Going further
+
+- **Emil Kowalski's other skills** (animations, gestures, mobile…) install with one command in the project's terminal:
   ```bash
   npx skills@latest add emilkowalski/skills
+  ```
+- **Update Impeccable** to its latest version:
+  ```bash
+  npx impeccable install
   ```
 - **The Figma MCP server**: if you use Figma, it lets the assistant read your designs straight from a link. The `from-figma` skill uses it automatically. Setup depends on your editor: search for "Figma MCP" in its docs.
 
